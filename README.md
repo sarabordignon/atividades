@@ -6,7 +6,7 @@ Sistema de gestão para oficina mecânica desenvolvido em **Python** com integra
 
 - **Inserção de dados**: cadastro de carros, peças, estoque, funcionários, pessoas e serviços
 - **Exibição de dados**: consulta e listagem de cada uma das entidades acima
-- **Censura de informações sensíveis**: campos como placa, ID, CPF são ocultados na exibição, protegendo dados que não devem ser expostos diretamente
+- **Censura de informações sensíveis**: campos como placa, ID, CPF, telefone e entre outras são ocultados na exibição, protegendo dados que não devem ser expostos diretamente
 
 ##  Tecnologias utilizadas
 
